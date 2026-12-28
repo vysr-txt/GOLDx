@@ -1,5 +1,5 @@
-**Required Notice:** Copyright (c) 2026 .vysr
-**Required Notice:** Author: .vysr (Discord: @.vysr)
+**Required Notice:** Copyright (c) 2026 vysr
+**Required Notice:** Author: vysr (Discord: @.vysr)
 
 # PolyForm Noncommercial License 1.0.0
 
@@ -38,7 +38,7 @@ URL for them above, as well as copies of any plain-text lines
 beginning with `Required Notice:` that the licensor provided
 with the software.  For example:
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+> Required Notice: Copyright vysr (http://index.66ghz.com)
 
 ## Changes and New Works License
 
