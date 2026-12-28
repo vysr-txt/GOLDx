@@ -18,7 +18,6 @@
 ## Screenshots
 <img src="https://i.imgur.com/IGhWAa7.png" alt="Screenshot" width="50%"/><img src="https://i.imgur.com/nFgg1Ex.png" alt="Screenshot" width="50%"/>
 <img src="https://i.imgur.com/QILK3Rj.png" alt="Screenshot" width="50%"/><img src="https://i.imgur.com/FlxIsTa.png" alt="Screenshot" width="50%"/>
-<img src="https://i.imgur.com/aYTMsC4.png" alt="Screenshot" width="100%"/>
 
 ## Installation
 
