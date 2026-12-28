@@ -1,5 +1,6 @@
 **Required Notice:** Copyright (c) 2026 vysr
 **Required Notice:** Author: vysr (Discord: @.vysr)
+**Please also link to my website:** Link: index.66ghz.com
 
 # PolyForm Noncommercial License 1.0.0
 
