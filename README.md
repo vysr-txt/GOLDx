@@ -2,8 +2,6 @@
 
 <img src="https://i.imgur.com/w1PkO59.gif" alt="GOLDx Banner" width="100%"/>
 
-# GOLDx
-
 [![Status](https://img.shields.io/badge/Status-Coming%20Soon-gold?style=for-the-badge)](#)
 [![Java](https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge&logo=openjdk)](#)
 [![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey?style=for-the-badge&logo=windows)](#)
